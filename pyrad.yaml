@@ -1,0 +1,35 @@
+# PyRadiomics feature extraction configuration
+imageType:
+  Original: {}
+  LoG:
+    sigma: [1.0, 2.0, 3.0]
+  Wavelet: {}
+  Square: {}
+  SquareRoot: {}
+  Logarithm: {}
+  Exponential: {}
+  Gradient: {}
+
+featureClass:
+  firstorder: []
+  shape: []
+  glcm: []
+  glrlm: []
+  glszm: []
+  gldm: []
+  ngtdm: []
+
+setting:
+  resampledPixelSpacing: [1, 1, 1]
+  interpolator: sitkBSpline
+  label: 1
+  binWidth: 25
+  normalize: true
+  normalizeScale: 100
+  force2D: false
+  correctMask: true
+  geometryTolerance: 1e-6
+  padDistance: 0
+  voxelArrayShift: 300
+  removeOutliers: 3
+  resegmentRange: [0, 10000]
