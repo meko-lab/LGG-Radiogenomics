@@ -1,0 +1,11 @@
+# Direct dependencies of the scripts currently shared in LGG-Radiogenomics.
+# PyRadiomics 3.0.1 is the version reported in the associated publication.
+# Other original package versions have not yet been verified.
+numpy
+pandas
+openpyxl
+Pillow
+SimpleITK
+pyradiomics==3.0.1
+scikit-learn
+xgboost

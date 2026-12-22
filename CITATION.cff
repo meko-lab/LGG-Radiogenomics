@@ -1,0 +1,27 @@
+cff-version: "1.2.0"
+message: "If you use this research framework, please cite the associated publication."
+title: "LGG-Radiogenomics"
+type: software
+authors:
+  - family-names: "Konuk"
+    given-names: "Merve"
+repository-code: "https://github.com/meko-lab/LGG-Radiogenomics"
+preferred-citation:
+  type: article
+  title: "Linking MRI radiomics to transcriptomics-based radiosensitivity in lower-grade glioma: A radiogenomic framework"
+  authors:
+    - family-names: "Konuk"
+      given-names: "Merve"
+    - family-names: "Toker"
+      given-names: "Ozan"
+    - family-names: "Öz"
+      given-names: "Ersoy"
+    - family-names: "Içelli"
+      given-names: "Orhan"
+  journal: "Physica Medica"
+  year: 2026
+  volume: 150
+  # CFF 1.2.0 has no dedicated article-number field; use the article locator.
+  start: "107186"
+  doi: "10.1016/j.ejmp.2026.107186"
+  url: "https://doi.org/10.1016/j.ejmp.2026.107186"
